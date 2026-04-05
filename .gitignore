@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+*.db
+mlruns/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Test reports
+reports/*.html
+reports/unit-coverage/
+reports/e2e-coverage/
+
+# Models
+models/
+
+# Test reports
+reports/*.html
+reports/unit-coverage/
+reports/e2e-coverage/
+
+# Models
+models/
