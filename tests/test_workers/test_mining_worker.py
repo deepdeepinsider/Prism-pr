@@ -89,3 +89,13 @@ async def test_mining_worker_skips_bad_commit():
 
     assert result["status"] == "completed"
     assert mock_db.add_feature_sample.await_count == 1
+
+
+def test_worker_settings_has_redis_settings():
+    from ristretto.workers.mining_worker import WorkerSettings
+    assert WorkerSettings.redis_settings is not None
+
+
+def test_worker_settings_on_startup_defined():
+    from ristretto.workers.mining_worker import WorkerSettings
+    assert hasattr(WorkerSettings, "on_startup")

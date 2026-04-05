@@ -3,7 +3,12 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+from arq.connections import RedisSettings as ArqRedisSettings
 from pydriller import Repository
+
+from ristretto.config import settings as app_settings
+from ristretto.core.model.registry import ModelRegistry
+from ristretto.core.storage.db import RistrettoDB
 
 from ristretto.core.features.feature_builder import extract
 from ristretto.core.ingestion.git_miner import _extract_from_commit
@@ -67,6 +72,20 @@ async def mine_repository_task(ctx: dict, payload: dict[str, Any]) -> dict:
     }
 
 
+async def startup(ctx: dict) -> None:
+    db = RistrettoDB(app_settings.database_url)
+    await db.init()
+    registry = ModelRegistry(
+        min_samples=app_settings.min_samples_for_ml,
+        drift_threshold=app_settings.retrain_drift_threshold,
+        models_dir=app_settings.models_dir,
+    )
+    registry.scan_and_load_all()
+    ctx["db"] = db
+    ctx["registry"] = registry
+
+
 class WorkerSettings:
     functions = [mine_repository_task]
-    redis_settings = None  # updated in Task 7
+    redis_settings = ArqRedisSettings.from_dsn(app_settings.arq_redis_url)
+    on_startup = startup
