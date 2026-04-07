@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "ristretto"
+name = "prism"
 version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
@@ -40,4 +40,4 @@ asyncio_mode = "auto"
 testpaths = ["tests"]
 
 [tool.coverage.run]
-source = ["ristretto"]
+source = ["prism"]

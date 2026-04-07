@@ -1,7 +1,7 @@
 import json
 import pytest
 from httpx import AsyncClient, ASGITransport
-from ristretto.api.main import app
+from prism.api.main import app
 
 
 @pytest.fixture
@@ -104,8 +104,8 @@ from unittest.mock import AsyncMock, patch, MagicMock
 
 
 async def test_pr_score_persisted_to_db(pr_opened_payload):
-    with patch("ristretto.api.routers.webhook._get_db") as mock_get_db, \
-         patch("ristretto.api.routers.webhook._get_arq_pool", return_value=None):
+    with patch("prism.api.routers.webhook._get_db") as mock_get_db, \
+         patch("prism.api.routers.webhook._get_arq_pool", return_value=None):
         mock_db = AsyncMock()
         mock_get_db.return_value = mock_db
 
@@ -127,8 +127,8 @@ async def test_pr_score_persisted_to_db(pr_opened_payload):
 
 
 async def test_mining_job_enqueued_on_pr(pr_opened_payload):
-    with patch("ristretto.api.routers.webhook._get_db") as mock_get_db, \
-         patch("ristretto.api.routers.webhook._get_arq_pool") as mock_get_pool:
+    with patch("prism.api.routers.webhook._get_db") as mock_get_db, \
+         patch("prism.api.routers.webhook._get_arq_pool") as mock_get_pool:
         mock_get_db.return_value = AsyncMock()
         mock_pool = AsyncMock()
         mock_get_pool.return_value = mock_pool

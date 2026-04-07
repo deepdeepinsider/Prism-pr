@@ -152,6 +152,6 @@ class RistrettoTrainer:
                 save_path = Path(model_dir)
                 model.save(save_path)
                 mlflow.log_artifacts(str(save_path), artifact_path="model")
-                mlflow.register_model(f"runs:/{run.info.run_id}/model", f"ristretto-{tenant_id}")
+                mlflow.register_model(f"runs:/{run.info.run_id}/model", f"prism-{tenant_id}")
 
         return model

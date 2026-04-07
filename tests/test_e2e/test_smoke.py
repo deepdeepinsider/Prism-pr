@@ -5,8 +5,8 @@ import pytest
 from httpx import AsyncClient, ASGITransport
 from unittest.mock import AsyncMock, patch, MagicMock
 
-from ristretto.api.main import app
-from ristretto.core.storage.db import RistrettoDB
+from prism.api.main import app
+from prism.core.storage.db import RistrettoDB
 
 
 @pytest.fixture
@@ -39,8 +39,8 @@ async def test_health():
 
 
 async def test_webhook_pr_opened_returns_score(pr_payload, db):
-    with patch("ristretto.api.routers.webhook._get_db") as mock_get_db, \
-         patch("ristretto.api.routers.webhook._get_arq_pool", return_value=None):
+    with patch("prism.api.routers.webhook._get_db") as mock_get_db, \
+         patch("prism.api.routers.webhook._get_arq_pool", return_value=None):
         mock_get_db.return_value = db
         async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
             resp = await client.post(
@@ -71,9 +71,9 @@ async def test_webhook_non_pr_event_ignored():
 
 
 async def test_webhook_then_scores_readable(pr_payload, db):
-    with patch("ristretto.api.routers.webhook._get_db") as mock_get_db, \
-         patch("ristretto.api.routers.webhook._get_arq_pool", return_value=None), \
-         patch("ristretto.api.routers.scores._get_db") as mock_scores_get_db:
+    with patch("prism.api.routers.webhook._get_db") as mock_get_db, \
+         patch("prism.api.routers.webhook._get_arq_pool", return_value=None), \
+         patch("prism.api.routers.scores._get_db") as mock_scores_get_db:
         mock_get_db.return_value = db
         mock_scores_get_db.return_value = db
         async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
@@ -92,7 +92,7 @@ async def test_webhook_then_scores_readable(pr_payload, db):
 
 
 async def test_reload_nonexistent_tenant():
-    with patch("ristretto.api.main._registry") as mock_registry:
+    with patch("prism.api.main._registry") as mock_registry:
         mock_registry.load_from_disk = MagicMock()
         mock_registry.get_model.return_value = None
         async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:

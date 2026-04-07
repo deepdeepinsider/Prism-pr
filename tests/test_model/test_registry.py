@@ -1,7 +1,7 @@
 import pytest
 import numpy as np
-from ristretto.core.model.registry import ModelRegistry, ModelMeta
-from ristretto.core.model.trainer import FEATURE_COLS
+from prism.core.model.registry import ModelRegistry, ModelMeta
+from prism.core.model.trainer import FEATURE_COLS
 
 
 def make_features(seed=0):
@@ -34,7 +34,7 @@ def test_auto_train_at_custom_threshold():
 def test_retrain_on_drift():
     registry = ModelRegistry()
     meta = ModelMeta(tenant_id="t3", accuracy=0.85, version=1)
-    from ristretto.core.model.trainer import RistrettoTrainer
+    from prism.core.model.trainer import RistrettoTrainer
     X = np.random.rand(60, len(FEATURE_COLS)).astype(np.float32)
     y = (np.random.rand(60) > 0.7).astype(np.float32)
     model = RistrettoTrainer().fit(X, y)
@@ -45,7 +45,7 @@ def test_retrain_on_drift():
 def test_no_retrain_if_stable():
     registry = ModelRegistry()
     meta = ModelMeta(tenant_id="t4", accuracy=0.85, version=1)
-    from ristretto.core.model.trainer import RistrettoTrainer
+    from prism.core.model.trainer import RistrettoTrainer
     X = np.random.rand(60, len(FEATURE_COLS)).astype(np.float32)
     y = (np.random.rand(60) > 0.7).astype(np.float32)
     model = RistrettoTrainer().fit(X, y)
@@ -55,7 +55,7 @@ def test_no_retrain_if_stable():
 
 def test_register_and_get():
     registry = ModelRegistry()
-    from ristretto.core.model.trainer import RistrettoTrainer
+    from prism.core.model.trainer import RistrettoTrainer
     X = np.random.rand(60, len(FEATURE_COLS)).astype(np.float32)
     y = (np.random.rand(60) > 0.7).astype(np.float32)
     model = RistrettoTrainer().fit(X, y)

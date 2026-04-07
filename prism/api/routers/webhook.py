@@ -6,10 +6,10 @@ import hashlib
 
 from fastapi import APIRouter, Header, HTTPException, Request, BackgroundTasks
 
-from ristretto.config import settings
-from ristretto.core.features.feature_builder import extract
-from ristretto.core.scorer.risk_scorer import RiskScorer
-from ristretto.core.storage.db import RistrettoDB
+from prism.config import settings
+from prism.core.features.feature_builder import extract
+from prism.core.scorer.risk_scorer import RiskScorer
+from prism.core.storage.db import RistrettoDB
 
 router = APIRouter(prefix="/webhook", tags=["webhook"])
 

@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from fastapi import APIRouter
 
-from ristretto.core.storage.db import RistrettoDB
-from ristretto.config import settings
+from prism.core.storage.db import RistrettoDB
+from prism.config import settings
 
 router = APIRouter(prefix="/scores", tags=["scores"])
 

@@ -63,7 +63,7 @@ def main() -> None:
         "--tb=short",
         f"--html={REPORTS / 'unit-report.html'}",
         "--self-contained-html",
-        "--cov=ristretto",
+        "--cov=prism",
         "--cov-report=term-missing",
         f"--cov-report=html:{REPORTS / 'unit-coverage'}",
     ]

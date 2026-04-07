@@ -6,13 +6,13 @@ from typing import Any
 from arq.connections import RedisSettings as ArqRedisSettings
 from pydriller import Repository
 
-from ristretto.config import settings as app_settings
-from ristretto.core.model.registry import ModelRegistry
-from ristretto.core.storage.db import RistrettoDB
+from prism.config import settings as app_settings
+from prism.core.model.registry import ModelRegistry
+from prism.core.storage.db import RistrettoDB
 
-from ristretto.core.features.feature_builder import extract
-from ristretto.core.ingestion.git_miner import _extract_from_commit
-from ristretto.core.ingestion.szz_labeler import is_bug_fix
+from prism.core.features.feature_builder import extract
+from prism.core.ingestion.git_miner import _extract_from_commit
+from prism.core.ingestion.szz_labeler import is_bug_fix
 
 logger = logging.getLogger(__name__)
 

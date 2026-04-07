@@ -6,8 +6,8 @@ from typing import Any
 
 import numpy as np
 
-from ristretto.core.scorer.heuristic import heuristic_score
-from ristretto.core.model.trainer import FEATURE_COLS
+from prism.core.scorer.heuristic import heuristic_score
+from prism.core.model.trainer import FEATURE_COLS
 
 
 class RiskLevel(str, Enum):

@@ -1,5 +1,5 @@
 import pytest
-from ristretto.core.features.feature_builder import extract
+from prism.core.features.feature_builder import extract
 
 
 def test_churn_extraction():

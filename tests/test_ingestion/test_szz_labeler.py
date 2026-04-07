@@ -1,6 +1,6 @@
 import pytest
 from unittest.mock import MagicMock
-from ristretto.core.ingestion.szz_labeler import (
+from prism.core.ingestion.szz_labeler import (
     is_bug_fix,
     extract_issue_refs,
     find_inducing_commits,

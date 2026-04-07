@@ -118,15 +118,105 @@
   },
   "hotPaths": [
     {
+      "path": "",
+      "accessCount": 9,
+      "lastAccessed": 1775540323466,
+      "type": "directory"
+    },
+    {
       "path": "tests\\test_e2e\\test_smoke.py",
-      "accessCount": 3,
-      "lastAccessed": 1775410558534,
+      "accessCount": 8,
+      "lastAccessed": 1775540176112,
+      "type": "file"
+    },
+    {
+      "path": "demo_local.py",
+      "accessCount": 8,
+      "lastAccessed": 1775540236307,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_api\\test_webhook.py",
+      "accessCount": 7,
+      "lastAccessed": 1775540219451,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_workers\\test_mining_worker.py",
+      "accessCount": 6,
+      "lastAccessed": 1775540299977,
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "accessCount": 5,
+      "lastAccessed": 1775539949817,
+      "type": "file"
+    },
+    {
+      "path": "demo.py",
+      "accessCount": 5,
+      "lastAccessed": 1775539979465,
       "type": "file"
     },
     {
       "path": "scripts\\run_tests.py",
+      "accessCount": 5,
+      "lastAccessed": 1775540164312,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_storage\\test_db.py",
+      "accessCount": 4,
+      "lastAccessed": 1775540199288,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_model\\test_registry.py",
+      "accessCount": 4,
+      "lastAccessed": 1775540207488,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_model\\test_trainer.py",
+      "accessCount": 4,
+      "lastAccessed": 1775540230299,
+      "type": "file"
+    },
+    {
+      "path": "demo_simple.py",
+      "accessCount": 4,
+      "lastAccessed": 1775540233053,
+      "type": "file"
+    },
+    {
+      "path": ".env.example",
       "accessCount": 3,
-      "lastAccessed": 1775410745047,
+      "lastAccessed": 1775539943350,
+      "type": "file"
+    },
+    {
+      "path": "prism\\api\\main.py",
+      "accessCount": 3,
+      "lastAccessed": 1775540029618,
+      "type": "file"
+    },
+    {
+      "path": "tests\\conftest.py",
+      "accessCount": 3,
+      "lastAccessed": 1775540155571,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_api\\test_reload.py",
+      "accessCount": 3,
+      "lastAccessed": 1775540177452,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_ingestion\\test_sentry_client.py",
+      "accessCount": 3,
+      "lastAccessed": 1775540204058,
       "type": "file"
     },
     {
@@ -142,15 +232,63 @@
       "type": "file"
     },
     {
-      "path": "tests\\test_api\\test_webhook.py",
+      "path": "prism\\config.py",
       "accessCount": 2,
-      "lastAccessed": 1775410558625,
+      "lastAccessed": 1775540026588,
       "type": "file"
     },
     {
-      "path": "tests\\conftest.py",
-      "accessCount": 1,
-      "lastAccessed": 1775410350146,
+      "path": "prism\\api\\routers\\webhook.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540064522,
+      "type": "file"
+    },
+    {
+      "path": "prism\\api\\routers\\scores.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540065646,
+      "type": "file"
+    },
+    {
+      "path": "prism\\workers\\mining_worker.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540066613,
+      "type": "file"
+    },
+    {
+      "path": "prism\\core\\model\\registry.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540067635,
+      "type": "file"
+    },
+    {
+      "path": "prism\\core\\model\\trainer.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540068762,
+      "type": "file"
+    },
+    {
+      "path": "prism\\core\\scorer\\risk_scorer.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540069793,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_ingestion\\test_szz_labeler.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540198122,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_scorer\\test_risk_scorer.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540201105,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_ingestion\\test_git_miner.py",
+      "accessCount": 2,
+      "lastAccessed": 1775540208708,
       "type": "file"
     },
     {
@@ -160,27 +298,45 @@
       "type": "file"
     },
     {
-      "path": "pyproject.toml",
-      "accessCount": 1,
-      "lastAccessed": 1775410359662,
-      "type": "file"
-    },
-    {
       "path": "tests",
       "accessCount": 1,
       "lastAccessed": 1775410496300,
       "type": "directory"
     },
     {
-      "path": "",
-      "accessCount": 1,
-      "lastAccessed": 1775410949977,
-      "type": "directory"
-    },
-    {
       "path": "TECHNICAL_DOCUMENTATION.md",
       "accessCount": 1,
       "lastAccessed": 1775522299583,
+      "type": "file"
+    },
+    {
+      "path": "ristretto\\core\\storage\\db.py",
+      "accessCount": 1,
+      "lastAccessed": 1775539902708,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_workers",
+      "accessCount": 1,
+      "lastAccessed": 1775540288015,
+      "type": "directory"
+    },
+    {
+      "path": "LICENSE",
+      "accessCount": 1,
+      "lastAccessed": 1775540342236,
+      "type": "file"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "accessCount": 1,
+      "lastAccessed": 1775540343536,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 1,
+      "lastAccessed": 1775540385109,
       "type": "file"
     }
   ],

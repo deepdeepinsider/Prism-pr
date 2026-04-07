@@ -1,6 +1,6 @@
 import pytest
 from unittest.mock import MagicMock
-from ristretto.core.ingestion.git_miner import (
+from prism.core.ingestion.git_miner import (
     CommitFeatures,
     _extract_from_commit,
     _entropy,

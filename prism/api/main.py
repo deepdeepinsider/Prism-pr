@@ -5,10 +5,10 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
-from ristretto.api.routers import webhook, scores
-from ristretto.config import settings
-from ristretto.core.model.registry import ModelRegistry
-from ristretto.core.storage.db import RistrettoDB
+from prism.api.routers import webhook, scores
+from prism.config import settings
+from prism.core.model.registry import ModelRegistry
+from prism.core.storage.db import RistrettoDB
 
 _db = RistrettoDB(settings.database_url)
 _registry = ModelRegistry(
@@ -32,7 +32,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Ristretto", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="Prism", version="0.1.0", lifespan=lifespan)
 
 app.include_router(webhook.router)
 app.include_router(scores.router)

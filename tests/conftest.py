@@ -1,7 +1,7 @@
 import pytest
 import pytest_asyncio
 from httpx import AsyncClient, ASGITransport
-from ristretto.api.main import app
+from prism.api.main import app
 
 
 @pytest.fixture

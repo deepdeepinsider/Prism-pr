@@ -1,5 +1,5 @@
 from unittest.mock import AsyncMock, MagicMock, patch
-from ristretto.workers.mining_worker import mine_repository_task
+from prism.workers.mining_worker import mine_repository_task
 
 
 def make_mock_commit(sha, author, added, deleted, files, is_bug=False):
@@ -29,7 +29,7 @@ async def test_mining_worker_calls_db_add_feature_sample():
     ctx = {"db": mock_db, "registry": mock_registry}
     payload = {"repo": "org/repo", "pr_number": 1, "tenant_id": "t1", "repo_url": "https://github.com/org/repo"}
 
-    with patch("ristretto.workers.mining_worker.Repository") as MockRepo:
+    with patch("prism.workers.mining_worker.Repository") as MockRepo:
         MockRepo.return_value.__iter__ = MagicMock(return_value=iter(commits))
         result = await mine_repository_task(ctx, payload)
 
@@ -44,7 +44,7 @@ async def test_mining_worker_adds_samples_to_registry():
     ctx = {"db": mock_db, "registry": mock_registry}
     payload = {"repo": "org/repo", "pr_number": 2, "tenant_id": "t2", "repo_url": "https://github.com/org/repo"}
 
-    with patch("ristretto.workers.mining_worker.Repository") as MockRepo:
+    with patch("prism.workers.mining_worker.Repository") as MockRepo:
         MockRepo.return_value.__iter__ = MagicMock(return_value=iter(commits))
         await mine_repository_task(ctx, payload)
 
@@ -61,7 +61,7 @@ async def test_mining_worker_handles_clone_error():
     ctx = {"db": mock_db, "registry": mock_registry}
     payload = {"repo": "org/repo", "pr_number": 3, "tenant_id": "t3", "repo_url": "https://github.com/org/repo"}
 
-    with patch("ristretto.workers.mining_worker.Repository", side_effect=Exception("clone failed")):
+    with patch("prism.workers.mining_worker.Repository", side_effect=Exception("clone failed")):
         result = await mine_repository_task(ctx, payload)
 
     assert result["status"] == "error"
@@ -83,7 +83,7 @@ async def test_mining_worker_skips_bad_commit():
     ctx = {"db": mock_db, "registry": mock_registry}
     payload = {"repo": "org/repo", "pr_number": 4, "tenant_id": "t4", "repo_url": "https://github.com/org/repo"}
 
-    with patch("ristretto.workers.mining_worker.Repository") as MockRepo:
+    with patch("prism.workers.mining_worker.Repository") as MockRepo:
         MockRepo.return_value.__iter__ = MagicMock(return_value=iter([bad, good]))
         result = await mine_repository_task(ctx, payload)
 
@@ -92,10 +92,10 @@ async def test_mining_worker_skips_bad_commit():
 
 
 def test_worker_settings_has_redis_settings():
-    from ristretto.workers.mining_worker import WorkerSettings
+    from prism.workers.mining_worker import WorkerSettings
     assert WorkerSettings.redis_settings is not None
 
 
 def test_worker_settings_on_startup_defined():
-    from ristretto.workers.mining_worker import WorkerSettings
+    from prism.workers.mining_worker import WorkerSettings
     assert hasattr(WorkerSettings, "on_startup")

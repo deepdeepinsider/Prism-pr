@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from ristretto.core.model.trainer import FEATURE_COLS, RistrettoModel, RistrettoTrainer
+from prism.core.model.trainer import FEATURE_COLS, RistrettoModel, RistrettoTrainer
 
 MIN_SAMPLES = 50
 

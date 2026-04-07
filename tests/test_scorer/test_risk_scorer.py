@@ -1,6 +1,6 @@
 import pytest
-from ristretto.core.scorer.risk_scorer import RiskScorer, RiskLevel, RiskResult
-from ristretto.core.model.trainer import RistrettoTrainer, FEATURE_COLS
+from prism.core.scorer.risk_scorer import RiskScorer, RiskLevel, RiskResult
+from prism.core.model.trainer import RistrettoTrainer, FEATURE_COLS
 import numpy as np
 
 

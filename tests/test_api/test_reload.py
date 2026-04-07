@@ -1,10 +1,10 @@
 from unittest.mock import patch, MagicMock
 from httpx import AsyncClient, ASGITransport
-from ristretto.api.main import app
+from prism.api.main import app
 
 
 async def test_reload_returns_404_when_no_model():
-    with patch("ristretto.api.main._registry") as mock_registry:
+    with patch("prism.api.main._registry") as mock_registry:
         mock_registry.load_from_disk = MagicMock()
         mock_registry.get_model.return_value = None
 
@@ -18,7 +18,7 @@ async def test_reload_returns_404_when_no_model():
 
 
 async def test_reload_returns_200_when_model_loaded():
-    with patch("ristretto.api.main._registry") as mock_registry:
+    with patch("prism.api.main._registry") as mock_registry:
         mock_registry.load_from_disk = MagicMock()
         mock_registry.get_model.return_value = MagicMock()
 

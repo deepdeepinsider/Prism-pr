@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     sentry_auth_token: str = ""
     sentry_org: str = ""
 
-    database_url: str = "sqlite+aiosqlite:///./ristretto.db"
+    database_url: str = "sqlite+aiosqlite:///./prism.db"
     redis_url: str = "redis://localhost:6379"
     mlflow_tracking_uri: str = "./mlruns"
     models_dir: str = "./models"

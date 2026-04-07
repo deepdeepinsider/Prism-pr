@@ -1,6 +1,6 @@
 import pytest
 import numpy as np
-from ristretto.core.model.trainer import RistrettoTrainer, RistrettoModel, FEATURE_COLS
+from prism.core.model.trainer import RistrettoTrainer, RistrettoModel, FEATURE_COLS
 
 
 def make_training_data(n=60, seed=42):
@@ -79,7 +79,7 @@ def test_mlflow_logs_params_and_metrics():
     mock_run.__enter__ = MagicMock(return_value=mock_run)
     mock_run.__exit__ = MagicMock(return_value=False)
 
-    with patch("ristretto.core.model.trainer.mlflow") as mock_mlflow:
+    with patch("prism.core.model.trainer.mlflow") as mock_mlflow:
         mock_mlflow.start_run.return_value = mock_run
         trainer.fit(X, y)
 
@@ -100,7 +100,7 @@ def test_mlflow_registers_model(tmp_path):
     mock_run.info = MagicMock()
     mock_run.info.run_id = "test-run-id"
 
-    with patch("ristretto.core.model.trainer.mlflow") as mock_mlflow:
+    with patch("prism.core.model.trainer.mlflow") as mock_mlflow:
         mock_mlflow.start_run.return_value = mock_run
         trainer.fit(X, y, tenant_id="tenant_mlflow", model_dir=str(tmp_path / "model"))
 

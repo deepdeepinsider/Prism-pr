@@ -1,8 +1,8 @@
 import pytest
 import httpx
 from unittest.mock import AsyncMock, MagicMock, patch
-from ristretto.core.ingestion import sentry_client
-from ristretto.core.ingestion.sentry_client import get_service_error_signal
+from prism.core.ingestion import sentry_client
+from prism.core.ingestion.sentry_client import get_service_error_signal
 
 
 @pytest.fixture(autouse=True)
@@ -58,7 +58,7 @@ async def test_retry_on_429(mocker):
     resp_200 = make_response(200, [[0, 50]])
     mock_client.get.side_effect = [resp_429, resp_200]
 
-    mocker.patch("ristretto.core.ingestion.sentry_client.asyncio.sleep", new=AsyncMock())
+    mocker.patch("prism.core.ingestion.sentry_client.asyncio.sleep", new=AsyncMock())
 
     signal = await get_service_error_signal(
         "retryproject", _client=mock_client

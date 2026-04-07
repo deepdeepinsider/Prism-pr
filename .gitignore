@@ -1,28 +1,47 @@
+# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 dist/
 build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment
 .env
+
+# Database
 *.db
+
+# MLflow
 mlruns/
+
+# Models (trained artifacts, not committed)
+models/
+
+# Test artifacts
 .pytest_cache/
 .coverage
 htmlcov/
+reports/*.html
+reports/unit-coverage/
+reports/e2e-coverage/
+
+# Logs
 *.log
 
-# Test reports
-reports/*.html
-reports/unit-coverage/
-reports/e2e-coverage/
+# OS
+.DS_Store
+Thumbs.db
 
-# Models
-models/
+# IDE
+.vscode/
+.idea/
+*.swp
 
-# Test reports
-reports/*.html
-reports/unit-coverage/
-reports/e2e-coverage/
-
-# Models
-models/
+# Internal tooling
+.omc/

@@ -1,5 +1,5 @@
 import pytest
-from ristretto.core.storage.db import RistrettoDB
+from prism.core.storage.db import RistrettoDB
 
 
 @pytest.fixture
@@ -82,12 +82,12 @@ async def test_sample_count_zero_for_new_tenant(db):
 
 
 def test_settings_has_models_dir():
-    from ristretto.config import settings
+    from prism.config import settings
     assert hasattr(settings, "models_dir")
     assert isinstance(settings.models_dir, str)
 
 
 def test_settings_has_arq_redis_url():
-    from ristretto.config import settings
+    from prism.config import settings
     assert hasattr(settings, "arq_redis_url")
     assert isinstance(settings.arq_redis_url, str)
