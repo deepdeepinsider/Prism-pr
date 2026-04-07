@@ -97,10 +97,14 @@ async def github_webhook(
 
     pool = _get_arq_pool()
     if pool is not None:
+        repo_url = payload.get("repository", {}).get("clone_url", "")
+        if not repo_url and repo:
+            repo_url = f"https://github.com/{repo}.git"
         await pool.enqueue_job(
             "mine_repository_task",
             {
                 "repo": repo,
+                "repo_url": repo_url,
                 "pr_number": pr_number,
                 "tenant_id": tenant_id,
             },

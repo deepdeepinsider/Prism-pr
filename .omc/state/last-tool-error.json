@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"C:\\\\Users\\\\xschen12\\\\Desktop\\\\ristretto\"}",
+  "error": "EISDIR: illegal operation on a directory, read 'C:\\Users\\xschen12\\Desktop\\ristretto'",
+  "timestamp": "2026-04-05T17:32:22.329Z",
+  "retry_count": 1
+}

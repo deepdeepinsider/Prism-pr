@@ -1,0 +1,188 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775410114084,
+  "projectRoot": "C:\\Users\\xschen12\\Desktop\\ristretto",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "fastapi",
+        "version": null,
+        "category": "backend"
+      },
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "scripts",
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1775410114047,
+      "keyFiles": []
+    },
+    "models": {
+      "path": "models",
+      "purpose": "Data models",
+      "fileCount": 0,
+      "lastAccessed": 1775410114049,
+      "keyFiles": []
+    },
+    "reports": {
+      "path": "reports",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1775410114050,
+      "keyFiles": [
+        "smoke-check.html"
+      ]
+    },
+    "ristretto": {
+      "path": "ristretto",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1775410114051,
+      "keyFiles": [
+        "config.py",
+        "__init__.py"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 1,
+      "lastAccessed": 1775410114051,
+      "keyFiles": [
+        "__init__.py"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 2,
+      "lastAccessed": 1775410114052,
+      "keyFiles": [
+        "conftest.py",
+        "__init__.py"
+      ]
+    },
+    "ristretto\\api": {
+      "path": "ristretto\\api",
+      "purpose": "API routes",
+      "fileCount": 2,
+      "lastAccessed": 1775410114054,
+      "keyFiles": [
+        "main.py",
+        "__init__.py"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "tests\\test_e2e\\test_smoke.py",
+      "accessCount": 3,
+      "lastAccessed": 1775410558534,
+      "type": "file"
+    },
+    {
+      "path": "scripts\\run_tests.py",
+      "accessCount": 3,
+      "lastAccessed": 1775410745047,
+      "type": "file"
+    },
+    {
+      "path": "ristretto\\api\\routers\\webhook.py",
+      "accessCount": 2,
+      "lastAccessed": 1775410350243,
+      "type": "file"
+    },
+    {
+      "path": "ristretto\\api\\routers\\scores.py",
+      "accessCount": 2,
+      "lastAccessed": 1775410359484,
+      "type": "file"
+    },
+    {
+      "path": "tests\\test_api\\test_webhook.py",
+      "accessCount": 2,
+      "lastAccessed": 1775410558625,
+      "type": "file"
+    },
+    {
+      "path": "tests\\conftest.py",
+      "accessCount": 1,
+      "lastAccessed": 1775410350146,
+      "type": "file"
+    },
+    {
+      "path": "ristretto\\api\\main.py",
+      "accessCount": 1,
+      "lastAccessed": 1775410350351,
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "accessCount": 1,
+      "lastAccessed": 1775410359662,
+      "type": "file"
+    },
+    {
+      "path": "tests",
+      "accessCount": 1,
+      "lastAccessed": 1775410496300,
+      "type": "directory"
+    },
+    {
+      "path": "",
+      "accessCount": 1,
+      "lastAccessed": 1775410949977,
+      "type": "directory"
+    },
+    {
+      "path": "TECHNICAL_DOCUMENTATION.md",
+      "accessCount": 1,
+      "lastAccessed": 1775522299583,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

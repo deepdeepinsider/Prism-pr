@@ -52,6 +52,7 @@ class ModelRegistry:
         self._samples[tenant_id].append((features, label))
         if len(self._samples[tenant_id]) >= self._min_samples:
             self._auto_train(tenant_id)
+            self._samples[tenant_id] = []
 
     def _auto_train(self, tenant_id: str) -> None:
         samples = self._samples.get(tenant_id, [])

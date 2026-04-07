@@ -1,0 +1,249 @@
+{
+  "updatedAt": "2026-04-05T17:42:21.952Z",
+  "missions": [
+    {
+      "id": "session:84b694f7-8cad-4907-8396-863e9050c7ac:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-04-05T16:36:05.602Z",
+      "updatedAt": "2026-04-05T17:42:21.952Z",
+      "status": "done",
+      "workerCount": 19,
+      "taskCounts": {
+        "total": 19,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 19,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "general-purpose:a37b8df",
+          "role": "general-purpose",
+          "ownership": "a37b8dfbc5fa19de1",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T16:38:29.389Z"
+        },
+        {
+          "name": "general-purpose:a261f27",
+          "role": "general-purpose",
+          "ownership": "a261f278424173f16",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T16:45:48.898Z"
+        },
+        {
+          "name": "general-purpose:a9d9057",
+          "role": "general-purpose",
+          "ownership": "a9d90579d9693b0dd",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T16:49:13.913Z"
+        },
+        {
+          "name": "general-purpose:a6c29db",
+          "role": "general-purpose",
+          "ownership": "a6c29db77109f364e",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T16:53:28.435Z"
+        },
+        {
+          "name": "general-purpose:a06926d",
+          "role": "general-purpose",
+          "ownership": "a06926d120868c172",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T16:56:24.844Z"
+        },
+        {
+          "name": "general-purpose:ab97c55",
+          "role": "general-purpose",
+          "ownership": "ab97c5596916bc652",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:01:09.350Z"
+        },
+        {
+          "name": "general-purpose:a5e3069",
+          "role": "general-purpose",
+          "ownership": "a5e3069829199cf18",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:05:23.804Z"
+        },
+        {
+          "name": "general-purpose:a097c2a",
+          "role": "general-purpose",
+          "ownership": "a097c2a8c00505678",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:08:26.785Z"
+        },
+        {
+          "name": "general-purpose:abef5f5",
+          "role": "general-purpose",
+          "ownership": "abef5f5ffdcdff404",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:20:54.984Z"
+        },
+        {
+          "name": "general-purpose:a53ee5e",
+          "role": "general-purpose",
+          "ownership": "a53ee5e50a3336c3e",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:21:40.249Z"
+        },
+        {
+          "name": "general-purpose:a796c90",
+          "role": "general-purpose",
+          "ownership": "a796c903fa48e8541",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:22:48.313Z"
+        },
+        {
+          "name": "general-purpose:aff0edc",
+          "role": "general-purpose",
+          "ownership": "aff0edc36c92c7c44",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:24:42.907Z"
+        },
+        {
+          "name": "executor:a6d4b3a",
+          "role": "executor",
+          "ownership": "a6d4b3a6a8aa03181",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:34:24.798Z"
+        },
+        {
+          "name": "code-reviewer:ac1ee75",
+          "role": "code-reviewer",
+          "ownership": "ac1ee75c6aa8e3889",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:35:33.381Z"
+        },
+        {
+          "name": "code-reviewer:a01c20f",
+          "role": "code-reviewer",
+          "ownership": "a01c20f77cbcc5170",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:36:09.542Z"
+        },
+        {
+          "name": "executor:a792db8",
+          "role": "executor",
+          "ownership": "a792db81650a1270f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:38:09.273Z"
+        },
+        {
+          "name": "code-reviewer:af4f432",
+          "role": "code-reviewer",
+          "ownership": "af4f432ba8bbc658b",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:38:47.305Z"
+        },
+        {
+          "name": "code-reviewer:ac19388",
+          "role": "code-reviewer",
+          "ownership": "ac19388de0e48abc9",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:39:15.359Z"
+        },
+        {
+          "name": "executor:a580060",
+          "role": "executor",
+          "ownership": "a580060d229fbc15b",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T17:42:21.952Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:ac19388de0e48abc9:2026-04-05T17:38:57.790Z",
+          "at": "2026-04-05T17:38:57.790Z",
+          "kind": "update",
+          "agent": "code-reviewer:ac19388",
+          "detail": "started code-reviewer:ac19388",
+          "sourceKey": "session-start:ac19388de0e48abc9"
+        },
+        {
+          "id": "session-stop:ac19388de0e48abc9:2026-04-05T17:39:15.359Z",
+          "at": "2026-04-05T17:39:15.359Z",
+          "kind": "completion",
+          "agent": "code-reviewer:ac19388",
+          "detail": "completed",
+          "sourceKey": "session-stop:ac19388de0e48abc9"
+        },
+        {
+          "id": "session-start:a580060d229fbc15b:2026-04-05T17:39:30.059Z",
+          "at": "2026-04-05T17:39:30.059Z",
+          "kind": "update",
+          "agent": "executor:a580060",
+          "detail": "started executor:a580060",
+          "sourceKey": "session-start:a580060d229fbc15b"
+        },
+        {
+          "id": "session-stop:a580060d229fbc15b:2026-04-05T17:42:21.952Z",
+          "at": "2026-04-05T17:42:21.952Z",
+          "kind": "completion",
+          "agent": "executor:a580060",
+          "detail": "completed",
+          "sourceKey": "session-stop:a580060d229fbc15b"
+        }
+      ]
+    }
+  ]
+}

@@ -147,6 +147,7 @@ async def test_mining_job_enqueued_on_pr(pr_opened_payload):
             "mine_repository_task",
             {
                 "repo": "org/repo",
+                "repo_url": "https://github.com/org/repo.git",
                 "pr_number": 42,
                 "tenant_id": "default",
             },
